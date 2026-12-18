@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 <a href="https://github.com/Alex-siri">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=45&pause=1000&color=FFD700&center=true&vCenter=true&width=900&height=80&lines=Alula+Muzey+Araya;Full-Stack+Developer;" alt="Typing Name Animation" />
 </a>
@@ -67,7 +67,7 @@
 
 <div align="center">
   <p>Available for collaboration and full-time opportunities.</p>
-  <a href="https://www.linkedin.com/in/Alex-siri"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/alula-m-araya/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://t.me/dovvmas"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
  <a href="https://discord.com/users/alulamuzey"><img src="https://img.shields.io/badge/Discord-alulamuzey-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <br/><br/>
